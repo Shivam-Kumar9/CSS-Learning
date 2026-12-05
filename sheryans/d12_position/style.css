@@ -9,22 +9,35 @@ html,body{
     width: 100%;
     
 }
+#p{
 
-#car1{
-    height: 100px;
-    width: 100px;
+    background-color:   red;
+ color: rgb(255, 255, 255);border:6px solid red;
+}
+
+#c{
+    height: 2000px;
+    width: 100%;
     background-color: orange;
     color: aliceblue;
-   position: absolute;
-   right: 0%;
-   top: 50%;
+    
+
+}
+#c2{
+    height: 2000px;
+    width: 100%;
+    background-color: rgb(205, 173, 109);
+    color: aliceblue;
+    
 
 }
 
-#car2{
-  
-    height: 2000px;
-    width: 700px;
-    background-color:   red;
- color: rgb(255, 255, 255);
+#sticky{
+    position: sticky;
+    left: 200px;
+    top: 0;
+    height: 200px;
+    width: 300px;
+    background-color: rgb(162, 158, 150);
+    color: aliceblue;
 }
