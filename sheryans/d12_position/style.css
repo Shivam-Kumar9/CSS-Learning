@@ -11,22 +11,20 @@ html,body{
 }
 
 #car1{
-    height: 150px;
-    width: 200px;
-    background-color: green;
+    height: 100px;
+    width: 100px;
+    background-color: orange;
     color: aliceblue;
-}
-#car2{
-    position: absolute;
-    height: 190px;
-    width: 250px;
-    background-color: rgb(172, 196, 172);
-    color: aliceblue;
-}
-#car3{
+   position: absolute;
+   right: 0%;
+   top: 50%;
 
-    height: 200px;
-    width: 300px;
-    background-color: rgb(111, 119, 111);
- color: aliceblue;
+}
+
+#car2{
+  
+    height: 2000px;
+    width: 700px;
+    background-color:   red;
+ color: rgb(255, 255, 255);
 }
