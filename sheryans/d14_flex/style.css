@@ -1,0 +1,50 @@
+ @font-face{
+    font-family: apple-down;
+    src: url(./sf-pro-display_regular.woff2);
+ }
+@font-face {
+    font-family: nothing;
+    src: url('./BitcountGridDouble-VariableFont_CRSV\,ELSH\,ELXP\,slnt\,wght.ttf');
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:  apple-down
+   
+}
+
+body,html{
+    height: 100%;
+    width: 100%;
+}
+
+#nav{
+    height: 100px ;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 20px;
+     background-color: rgb(245, 236, 236);
+}
+
+#nav h1{
+    font-weight: 400;
+    font-size: large;
+}
+
+#im{
+    height: 500px;
+    width: 500px;
+    text-align: center;
+    background-image: url('https://www.apple.com/v/iphone/home/ck/images/overview/chapternav/iphone_duo__hefmlegzwbmi_large_2x.png');
+    background-position: center;
+    background-size: cover;
+    
+}
+
+#im h1{
+    font-family: nothing;
+    font-size: 90px;
+}
