@@ -32,31 +32,38 @@ body {
 top_l{
   background-color: royalblue;
 grid-area: top_l;
+border-radius: 20px;   
 }
 
 top_r{
   background-color: aquamarine;
   grid-area: top_r ;
+  border-radius: 20px;   
 }
 
 mid_a{
   background-color: bisque;
  grid-area: mid_a;
+ border-radius: 20px;   
 }
 
 mid_b{
   background-color: blueviolet;
   grid-area: mid_b;
+  border-radius: 20px;   
 }
 
 
 b_l{
   background-color: brown;
   grid-area: b_l;
+  border-radius: 20px;   
 }
 
 b_r{
   background-color: steelblue;
+
+ border-radius: 20px;   
   grid-area: b_r;
 }
 
