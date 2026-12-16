@@ -1,0 +1,17 @@
+
+@mixin  button_style($btn_color: lightgreen,$text-color : white,$t_size : 2rem){
+    padding: 10px;
+    background-color:  $btn_color;
+    color: $text-color;
+    font-size: $t_size;
+    cursor: pointer;
+    outline: none;
+    border: none;
+ 
+}
+
+$border_round : 8px;
+
+
+// jaab bhe  file me __ aata he uska alag se css file nahi banta unlike normal main file 
+// __  this double underscore treat file like small  project 
