@@ -14,12 +14,25 @@ body {
 
 .card{
     width : 300px;
-
+    border: 1px solid red;
+     position: relative;
     img{
         width: 100%;
     }
 
     div{
       font-size: 2rem;
+      color: white;
+      width: 100%;
+      background-color: rgb(77, 80, 82);
+      position: absolute;
+      display: none;
     }
+    
+
+}
+
+card:hover div{
+      bottom: 2rem;
+     display: block;
 }
